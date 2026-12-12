@@ -1,6 +1,6 @@
 # NGi-Subtitles
 
-![字幕总数 5,107 · 更新 2026-12-12](https://img.shields.io/badge/%E5%AD%97%E5%B9%95%E6%80%BB%E6%95%B0%205%2C107-%E6%9B%B4%E6%96%B0%202026--12--12-blue) <!-- subtitle-pool-badge -->
+![字幕总数 5,126 · 更新 2026-12-12](https://img.shields.io/badge/%E5%AD%97%E5%B9%95%E6%80%BB%E6%95%B0%205%2C126-%E6%9B%B4%E6%96%B0%202026--12--12-blue) <!-- subtitle-pool-badge -->
 
 ## 强烈感谢 jzdxjk 大佬的制作整理
 
